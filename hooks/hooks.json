@@ -1,0 +1,25 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --no-dev --project \"${CLAUDE_PLUGIN_ROOT}\" provenance brief"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --no-dev --project \"${CLAUDE_PLUGIN_ROOT}\" provenance hook-guard"
+          }
+        ]
+      }
+    ]
+  }
+}

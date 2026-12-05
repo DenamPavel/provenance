@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "provenance",
+  "description": "Marketplace for the Provenance plugin.",
+  "owner": {
+    "name": "DenamPavel"
+  },
+  "plugins": [
+    {
+      "name": "provenance",
+      "description": "Two-tier agent guidance (Pinned vs. Notes), session brief, conversational note review, and boundary drift checks.",
+      "version": "0.3.0",
+      "source": "./"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "provenance",
+  "version": "0.3.0",
+  "description": "Two-tier agent guidance (Pinned vs. Notes), session brief, conversational note review, and boundary drift checks.",
+  "author": {
+    "name": "DenamPavel"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/DenamPavel/provenance"
+}
