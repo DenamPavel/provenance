@@ -15,3 +15,5 @@ Keep a repository's agent guidance coherent and uncalcified with minimal human f
 - MUST: Keep the entire Python CLI standard-library-only and concise.
 - NEVER: Silently delete entries from `.provenance/notes.md` without a human review session.
 - MUST: Keep hooks inert (exit 0 with no output) in repositories without `.provenance/pinned.md`.
+- NEVER: Add a test or check whose only justification is that the repo already has similar ones.
+  - owner: "basically I'm trying to get ahead of potential issues" (2026-12-11, conversation adopting panel-trimmed additions)
