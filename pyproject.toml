@@ -1,6 +1,6 @@
 [project]
 name = "provenance"
-version = "0.3.0"
+version = "0.3.1"
 description = "Keeps agent guidance coherent and uncalcified with minimal human friction."
 readme = "README.md"
 requires-python = ">=3.12"

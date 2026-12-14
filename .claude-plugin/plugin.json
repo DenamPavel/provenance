@@ -1,6 +1,6 @@
 {
   "name": "provenance",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Two-tier agent guidance (Pinned vs. Notes), session brief, conversational note review, and boundary drift checks.",
   "author": {
     "name": "DenamPavel"
